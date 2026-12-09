@@ -1,0 +1,41 @@
+Generated with the built-in image generation tool. The saved masters are the final selected results; native-size conversion is performed by tools/pack_assets.py.
+
+adult_prompt
+
+Create a production game sprite sheet, square 2048x2048 PNG with TRUE TRANSPARENT ALPHA background. Exactly 4 columns by 4 rows of equal square cells, 16 separate complete owl sprites, no text, no labels, no grid lines, no scenery, no branch, no ground shadow. Generous transparent margin in every cell; no feather crosses its cell boundary. Consistent scale and same character across all cells. Highly detailed clean pixel art for a 320x240 ESP32 game, natural brown/tawny feathers, sharp clusters, warm readable outlines; ultimate adult sprite about 64 pixels high and flight sprite about 104 pixels wide.
+Subject: one friendly mature GREAT HORNED OWL, large gold eyes, obvious two ear tufts, white throat bib, buff face with dark outline, dark small hooked beak, mottled brown and buff feathers, horizontal chest barring, feathered feet. Real owl wings, no hands or clothes. Detailed but friendly, recognizable species.
+Exact left-to-right top-to-bottom sequence:
+row 1: 1 standing front view alert wings folded; 2 SAME standing pose eyes closed blink; 3 front view lifting ONE wing halfway in a wave; 4 front view ONE wing high waving, other folded.
+row 2: 5 crouching ready to launch facing RIGHT; 6 airborne side profile flying horizontally RIGHT, wings high upstroke; 7 airborne side profile flying horizontally RIGHT, wings spread horizontally at middle stroke; 8 airborne side profile flying horizontally RIGHT, wings DOWN in downstroke.
+row 3: 9 landing facing RIGHT wings braking and feet extended; 10 front view sleeping eyes closed head relaxed wings folded; 11 front view bending beak down toward food, no food object; 12 front view preening shoulder feathers.
+row 4: 13 front view happy eyes smiling, two wings partly out; 14 front view curious head tilted; 15 side profile horizontal flight RIGHT wings three-quarter raised between middle and upstroke; 16 side profile horizontal flight RIGHT wings partly lowered between middle and downstroke.
+Keep adult feather identity consistent. Flying bodies are level parallel to ground, NOT upright hovering. No extra owls in any cell. Transparent empty cells background, no checkerboard baked in.
+
+owlet_prompt
+
+Use the attached adult sprite sheet as the exact layout and pose reference, but create the younger OWLET stage of the same friendly great horned owl. Production square PNG sprite sheet on TRUE TRANSPARENT ALPHA. EXACTLY 4 columns x 4 rows, all 16 equal square cells, no text, no grid, no shadows, no scenery. Keep each whole owl well inside its cell with at least 8% margin. Detailed soft pixel-art feather clusters readable at 48-56 pixels tall; plump fluffy buff-gray and warm tawny juvenile down, small emerging ear tufts, enormous golden eyes, dark little hooked beak, cream throat, shorter body and wings than adult. Never a generic chick or barn owl. Same consistent owlet across every cell. No hands, no clothing.
+Exact poses match reference:
+row1 standing front; standing blink closed eyes; one wing half-raised wave; one wing high wave.
+row2 crouch facing RIGHT; horizontal side-profile flight RIGHT wings UP; horizontal side-profile flight RIGHT wings level; horizontal side-profile flight RIGHT wings DOWN.
+row3 landing right feet extended; sleeping front eyes shut; feeding beak bent down without props; preening shoulder.
+row4 happy both wings partly out; curious head tilt; horizontal side-profile flight RIGHT wings three-quarter raised; horizontal side-profile flight RIGHT wings partly lowered.
+The flying owl's torso must be horizontal, not hovering upright. Show cute fledgling capability appropriate for a fantasy virtual pet. Preserve transparency not a checkerboard drawing. All owls fully visible and separated.
+
+owlet_alpha_prompt
+
+Edit ONLY the background of this owlet 4x4 game sprite sheet. Remove the entire white/gray checkerboard and replace it with a TRUE transparent alpha background. The checkerboard is currently baked into the RGB image and must be removed. Keep all sixteen owlets, their feather detail, colors, exact poses, positions, scale, spacing and 4x4 cell arrangement unchanged. Preserve cream-colored owl feathers, gold eyes and white throat patches; do not remove owl pixels. Output RGBA PNG with alpha=0 in all empty regions between the owls. No visible checker pattern, no solid white background, no text.
+
+forest_prompt
+
+Create a production 2D horizontal scrolling forest game background, very wide panorama aspect 3:1, 1920x640 PNG. Pure scenery ONLY: no owl, no animals, no people, no words, no UI, no border.
+Highly detailed pixel art with carefully chosen color clusters for eventual export to 640x172 pixels, natural warm greens, bark browns and gold sun shafts, believable forest with layered trees and distant mist, ferns, moss, small mushrooms. Side-on platformer viewpoint with continuous walkable soft moss clearing along the bottom 12% of image. Middle of image is relatively open and softly textured for flying owl silhouettes, not blocked by tree trunks. Three connected forest areas across whole width: left a fern glade; center a sunlit path; right an old massive tree with an accessible horizontal branch. This is a single continuous panoramic forest scene, no panels.
+PRECISION LAYOUT: main right-hand tree trunk centered at 89% of width; extend a clear sturdy moss-topped horizontal branch LEFT from trunk to 71% of image width. Branch's TOP landing surface must be at 45% image height, not near top edge. At horizontal position 79% image width the branch top is clear and flat at 45% height for a perched owl. Do not put leaves or vines over this landing spot. Branch thick enough to read at 2.8 inch screen. Tree upper canopy may go out of frame.
+Keep bottom ground at approximately 90% of image height with rich detail beneath. A low rounded moss stump around24% image width should have its TOP at90% image height, flush with general ground. All art fills canvas edge to edge. Crisp attractive richly shaded pixel art, not blurry, not watercolor, no isolated realistic photo fragments. This is a game background asset with room for sprites and no pre-drawn character.
+
+forest_layout_prompt
+
+Edit this game background, preserving the exact canvas ratio, pixel-art style, forest colors, tree trunk, distant forest and ground. Make ONLY these layout corrections: lower the entire large horizontal right-tree perch branch so that its top landing surface is at 46 percent of the total image height, especially at 79 percent of total image width. It currently sits too high near 31 percent. Keep the branch level and moss topped. Leave clear open air above it for a 64-pixel-tall owl in a 172-pixel-high final background. Remove the little stump in the lower-left clearing and replace it with continuous flat mossy ground level with the rest of the path, which stays at about85 percent image height. No owls or other animals. No text. Produce the complete continuous panorama, not a diagram.
+
+night_prompt
+
+Change ONLY the lighting and time of day of this production scrolling-forest background to a beautiful moonlit nighttime forest. Preserve EXACTLY the canvas dimensions, positions and geometry of every tree, especially the right-hand horizontal perch branch and the flat mossy ground. Do not move the branch or change its silhouette. Same forest and same pixel art style, softly illuminated midnight blue and deep teal shadows, silver-blue moonlight filtering through central upper canopy, readable moss and bark, gentle warm fireflies. Keep good contrast for a brown owl sprite, never near-black muddy scenery. No owl, no animals, no text, no UI. Output complete panorama with same composition.

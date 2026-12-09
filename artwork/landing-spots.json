@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Mossy stump",
+    "x": 280,
+    "y": 106,
+    "left": 238,
+    "top": 102,
+    "width": 84,
+    "height": 44
+  },
+  {
+    "name": "Sun-warmed rock",
+    "x": 770,
+    "y": 113,
+    "left": 724,
+    "top": 109,
+    "width": 92,
+    "height": 37
+  },
+  {
+    "name": "Hollow log",
+    "x": 950,
+    "y": 111,
+    "left": 895,
+    "top": 97,
+    "width": 110,
+    "height": 49
+  },
+  {
+    "name": "Tall stump",
+    "x": 1140,
+    "y": 91,
+    "left": 1102,
+    "top": 88,
+    "width": 76,
+    "height": 58
+  }
+]

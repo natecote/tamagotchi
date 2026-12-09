@@ -1,0 +1,31 @@
+{
+  "tool": "built-in image_gen",
+  "day": [
+    [
+      "spring",
+      "Use case: lighting-weather. Edit the provided ultra-wide 1280x172 forest panorama for a tiny side-scrolling game. STRICT preservation of full panorama, aspect ratio, camera perspective, composition and object coordinates. Keep every tree trunk, the long branch left of center, all FOUR foreground landing objects (stump near x280, rock x770, hollow log x950, tall stump x1140), and the horizontal walking surface at y146 in exactly the same positions and sizes. Do not crop or zoom or rearrange. Change only seasonal foliage, atmospheric colors and surface decoration. No animals, text, UI or borders. Detailed naturalistic pixel-art painterly style. SPRING DAY: fresh bright green new leaves, delicate white and pink blossoms among understory branches, tiny woodland flowers scattered in moss, fresh flowing brook, soft clear morning sunshine. Keep all landing tops clear and same height."
+    ],
+    [
+      "fall",
+      "Use case: lighting-weather. Edit the provided ultra-wide 1280x172 forest panorama for a tiny side-scrolling game. STRICT preservation of full panorama, aspect ratio, camera perspective, composition and object coordinates. Keep every tree trunk, the long branch left of center, all FOUR foreground landing objects (stump near x280, rock x770, hollow log x950, tall stump x1140), and the horizontal walking surface at y146 in exactly the same positions and sizes. Do not crop or zoom or rearrange. Change only seasonal foliage, atmospheric colors and surface decoration. No animals, text, UI or borders. Detailed naturalistic pixel-art painterly style. FALL DAY: rich amber, rust-orange and golden deciduous leaves, evergreen conifers stay deep green, scattered fallen leaves along mossy ground, mellow autumn sunshine. Keep all landing tops clear and same height."
+    ],
+    [
+      "winter",
+      "Use case: lighting-weather. Edit the provided ultra-wide 1280x172 forest panorama for a tiny side-scrolling game. STRICT preservation of full panorama, aspect ratio, camera perspective, composition and object coordinates. Keep every tree trunk, the long branch left of center, all FOUR foreground landing objects (stump near x280, rock x770, hollow log x950, tall stump x1140), and the horizontal walking surface at y146 in exactly the same positions and sizes. Do not crop or zoom or rearrange. Change only seasonal foliage, atmospheric colors and surface decoration. No animals, text, UI or borders. Detailed naturalistic pixel-art painterly style. WINTER DAY: a beautiful crisp snowy woodland with pale winter daylight, sparse bare deciduous twigs and snowy evergreens, cool blue distance, thin snow dusting on trunks, branches, stumps, log, boulder and ground. Keep original object silhouettes and all landing surface heights EXACTLY unchanged: snow is a painted dusting inside existing silhouettes, not thick piles. Stream remains visible with icy edges. Legible forms, no falling snow in foreground."
+    ]
+  ],
+  "night": [
+    [
+      "spring",
+      "Use case: lighting-weather. Create the NIGHT version of the provided spring forest panorama. Preserve EXACTLY the same panoramic strip bounds and white letterbox padding, every tree, branch, stump, rock, log, flower/leaf/snow shape and all object positions and sizes. Change ONLY the lighting and palette within the forest strip: soft cool moonlight, deep readable blues and teals, darker distant trees and a few subtle lights among foliage. No sunshine or bright daytime sky. Keep the spring blossoms softly visible. Do not crop, zoom, add a moon, add objects, redraw geometry, add text or change the blank padding. This is matching day/night game art."
+    ],
+    [
+      "fall",
+      "Use case: lighting-weather. Create the NIGHT version of the provided fall forest panorama. Preserve EXACTLY the same panoramic strip bounds and white letterbox padding, every tree, branch, stump, rock, log, flower/leaf/snow shape and all object positions and sizes. Change ONLY the lighting and palette within the forest strip: soft cool moonlight, deep readable blues and teals, darker distant trees and a few subtle lights among foliage. No sunshine or bright daytime sky. Keep the warm autumn leaf identity visible under cool moonlight. Do not crop, zoom, add a moon, add objects, redraw geometry, add text or change the blank padding. This is matching day/night game art."
+    ],
+    [
+      "winter",
+      "Use case: lighting-weather. Create the NIGHT version of the provided winter forest panorama. Preserve EXACTLY the same panoramic strip bounds and white letterbox padding, every tree, branch, stump, rock, log, flower/leaf/snow shape and all object positions and sizes. Change ONLY the lighting and palette within the forest strip: soft cool moonlight, deep readable blues and teals, darker distant trees and a few subtle lights among foliage. No sunshine or bright daytime sky. Snow reflects pale moonlight and remains clearly readable. Do not crop, zoom, add a moon, add objects, redraw geometry, add text or change the blank padding. This is matching day/night game art."
+    ]
+  ]
+}

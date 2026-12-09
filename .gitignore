@@ -1,0 +1,12 @@
+.DS_Store
+._*
+.pio/
+.flash-env/
+.flash-venv/
+__pycache__/
+*.pyc
+save-*.dat
+device-backup/
+*.log
+.env
+.env.*

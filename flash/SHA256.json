@@ -1,0 +1,7 @@
+{
+  "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+  "bootloader.bin": "3d234a7471f67b013686dabd4dee7c1fa915c9928463616a94bc9297acf1abf8",
+  "firmware.bin": "3fa03d2030ebfc68a0d4c73c60608f253821801974037e6bf9a882ef6b3b5adf",
+  "forest-friends-merged.bin": "85030eccbdc8367ea8eb29cec0afb113f9babf3cd3c87a8cf2ae9c56a773d9ae",
+  "partitions.bin": "aaae2888c5a6a348004b5b436f47abb25ae32e72d9003902955a998eda723edd"
+}

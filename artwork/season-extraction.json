@@ -1,0 +1,80 @@
+{
+  "spring-day": {
+    "master": "v5-spring-day.png",
+    "scene_box": [
+      0,
+      215,
+      2171,
+      507
+    ],
+    "native": [
+      1280,
+      172
+    ]
+  },
+  "spring-night": {
+    "master": "v5-spring-night.png",
+    "scene_box": [
+      0,
+      214,
+      2171,
+      506
+    ],
+    "native": [
+      1280,
+      172
+    ]
+  },
+  "fall-day": {
+    "master": "v5-fall-day.png",
+    "scene_box": [
+      0,
+      216,
+      2171,
+      507
+    ],
+    "native": [
+      1280,
+      172
+    ]
+  },
+  "fall-night": {
+    "master": "v5-fall-night.png",
+    "scene_box": [
+      0,
+      213,
+      2172,
+      507
+    ],
+    "native": [
+      1280,
+      172
+    ]
+  },
+  "winter-day": {
+    "master": "v5-winter-day.png",
+    "scene_box": [
+      0,
+      214,
+      2171,
+      507
+    ],
+    "native": [
+      1280,
+      172
+    ]
+  },
+  "winter-night": {
+    "master": "v5-winter-night.png",
+    "scene_box": [
+      0,
+      213,
+      2172,
+      506
+    ],
+    "native": [
+      1280,
+      172
+    ]
+  }
+}

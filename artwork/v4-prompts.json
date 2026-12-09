@@ -1,0 +1,25 @@
+{
+  "tool": "built-in image_gen",
+  "prompts": [
+    [
+      "forest-extension-day",
+      "Use case: illustration-story. Create a very wide 1920x516 pixel forest game panorama, detailed naturalistic pixel-art painterly style designed for final 640x172 resolution. This is the rightward continuation of the reference forest: begin at left with the mossy roots and trunk of the large tree at the reference's right edge, then open into a beautiful evergreen woodland with ferns, a quiet brook and distant sunlit trees. Side-on game view with a continuous flat mossy ground line 85 percent down the image. Upper space open enough for owl flight. No animals, no characters, no text, no UI. Natural golden daylight. Edge-to-edge scene, no borders. Stumps and rocks will be separate sprites; do not add prominent foreground obstacles. Reference image is visual style and join guidance, not an edit target."
+    ],
+    [
+      "owl-needs",
+      "Use case: illustration-story. Transparent game sprite sheet, precisely two columns by three rows, six separate full-body great horned owls on genuinely transparent background. Left column HUNGRY: looking at tummy, one wing on tummy, beak slightly open in a gentle request for food. Right column SAD AND BORED: slumped wings, drooping eyebrows, looking down, cute and clearly bored. Top row a very small round puffy cream-gray baby owlet, middle row medium fluffy tan owlet with developing ear tufts, bottom row mature mottled brown great horned owl with strong ear tufts. Beautiful detailed naturalistic pixel-art storybook game style, feather textures readable at 36/52/64 pixel heights. Each owl upright, eyes visible, feet directly under body, identical scale within each age row, generous clear gutters. No hearts, symbols, props, ground, shadows, lettering or borders. All six owls complete and separated, alpha transparency."
+    ],
+    [
+      "woodpecker",
+      "Use case: illustration-story. Transparent sprite sheet of a cute red-crowned black-and-white woodpecker visitor for a detailed forest pet game. Exactly four separate complete birds in a uniform 2x2 grid: upper left flying right wings raised, upper right flying right wings lowered, lower left flying right wings spread horizontally, lower right facing right perched upright leaning beak forward to peck. Genuine transparent background. Same individual, red crown, pointed bill, black wings with white patches, pale chest, readable silhouette. Beautiful detailed naturalistic pixel-art painterly feathers, downscaled sprite will be 36 pixels across. Consistent scale, wide empty gutters. No branch, props, text, labels, borders, shadows."
+    ],
+    [
+      "landing-places",
+      "Use case: illustration-story. Transparent forest game object sprite sheet with exactly four isolated objects in an evenly spaced 2x2 grid. Top left: broad mossy tree stump with clearly flat horizontal cut top. Top right: wide low gray boulder with moss and a flat top. Bottom left: a fallen hollow mossy log, viewed from the side, horizontal top. Bottom right: another tall mossy stump with flat cut top and little mushrooms at its base. These are landing platforms for a great horned owl. Beautiful detailed naturalistic pixel-art painterly woodland style, golden warm daylight, textured bark, realistic moss. Each object fully visible on genuinely transparent background, no cast ground shadows, no background, no text. All four tops easy for an owl to stand on, strong clean silhouettes, empty gutters."
+    ],
+    [
+      "forest-extension-night",
+      null
+    ]
+  ]
+}

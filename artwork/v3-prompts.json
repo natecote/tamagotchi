@@ -1,0 +1,17 @@
+{
+  "tool": "Built-in image_gen",
+  "prompts": [
+    [
+      "woodland-buttons",
+      "A production game UI sprite sheet on a truly transparent background with real alpha. Six separate horizontal rounded wooden sign buttons, 2 columns by 3 rows in equal cells, each button aspect ratio 80 wide to 48 high, consistent shape and size. Rich hand painted pixel art, carved honey-brown wood grain, dark bark edges, tiny moss patches and fern leaves around the corners, warm forest fairytale style. Top left: small food bowl icon in the upper half of the button. Top right: little golden firefly icon in the upper half. Middle left: small pink heart cradled by two leaves in the upper half. Middle right: crescent moon and two tiny stars in the upper half. Bottom left: plain wooden button with empty central space for a label. Bottom right: same plain button with subtle golden leaf border to show selected state. Leave the lower half of the first four buttons open and dark enough for cream-colored text later. NO text or letters anywhere. Do not join buttons. Each complete button within its cell with transparent margins. Detailed readable textures for eventual 80x48 pixels."
+    ],
+    [
+      "owl-snuggles",
+      "Production animated sprite atlas with true transparent alpha background. Four equal cells in a 2 by 2 grid, no text or scenery. The SAME PAIR of great horned owls in each cell, FULL BODIES, two adult owls of equal size, one warm tan-brown with cream bib and one slightly darker russet-brown, both recognizable ear tufts and golden eyes. Detailed storybook pixel art for a cozy woodland pet game, natural soft feathers and cute loving faces, no clothing. Top left: the pair sits tightly side by side, their cheeks touching, eyes open gently. Top right: they lean into each other, eyes softly closed, one wing around the other's shoulder. Bottom left: a tender cheek nuzzle, beaks close but not touching, slightly romantic and adorable, one small pink heart floating ABOVE them. Bottom right: same snuggling pair, eyes closed happily, a LARGE soft pink heart with a tiny gold sparkle floating above them. Heart scene celebrates that an egg is coming, innocent and family-friendly. Keep both owl bodies consistent size, baseline and placement in all four cells; generous transparent margins around birds, heart and outstretched wings. All sprites entirely inside cells. Suitable for eventual 112x96-pixel frames with pair about 85px wide and each owl 55px tall."
+    ],
+    [
+      "evergreen-flight",
+      "A production side-scrolling game landscape tile with transparent background (real alpha). Very wide panoramic strip of detailed EVERGREEN TREE TOPS seen from slightly above and from the side as a bird flies over a conifer forest. Fir and spruce crowns densely overlap across the entire bottom edge. Jagged irregular pointed silhouettes rise into transparent open space above. Rich deep emerald, moss green and blue-green needles, sunlit golden-green edges, fine branches and layered foliage, detailed storybook pixel-art matching a woodland owl game. NO ground, NO trunks extending up from above, NO sky painted in, NO birds, NO text, NO border. Edge-to-edge forest at the bottom, left and right edges at matching heights and colors for a seamless horizontal repeat. Wide 4:1 composition intended as a 640x96 pixel foreground strip. Highest treetop reaches about 65 percent of strip height from the bottom, leaving transparent air above."
+    ]
+  ]
+}

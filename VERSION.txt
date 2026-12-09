@@ -1,0 +1,3 @@
+Forest Friends V6
+Built December 5, 2026
+Device installation status: see VALIDATION.md

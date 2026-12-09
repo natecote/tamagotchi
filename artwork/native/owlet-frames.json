@@ -1,0 +1,226 @@
+[
+  {
+    "frame": 0,
+    "name": "idle",
+    "source_box": [
+      88,
+      51,
+      173,
+      248
+    ],
+    "offset": [
+      38,
+      28
+    ]
+  },
+  {
+    "frame": 1,
+    "name": "blink",
+    "source_box": [
+      379,
+      51,
+      172,
+      248
+    ],
+    "offset": [
+      38,
+      28
+    ]
+  },
+  {
+    "frame": 2,
+    "name": "wave-low",
+    "source_box": [
+      646,
+      65,
+      247,
+      235
+    ],
+    "offset": [
+      22,
+      31
+    ]
+  },
+  {
+    "frame": 3,
+    "name": "wave-high",
+    "source_box": [
+      972,
+      23,
+      240,
+      278
+    ],
+    "offset": [
+      23,
+      22
+    ]
+  },
+  {
+    "frame": 4,
+    "name": "takeoff",
+    "source_box": [
+      26,
+      434,
+      256,
+      153
+    ],
+    "offset": [
+      29,
+      48
+    ]
+  },
+  {
+    "frame": 5,
+    "name": "fly-up",
+    "source_box": [
+      359,
+      338,
+      244,
+      253
+    ],
+    "offset": [
+      40,
+      10
+    ]
+  },
+  {
+    "frame": 6,
+    "name": "fly-level",
+    "source_box": [
+      645,
+      437,
+      264,
+      126
+    ],
+    "offset": [
+      36,
+      39
+    ]
+  },
+  {
+    "frame": 7,
+    "name": "fly-down",
+    "source_box": [
+      963,
+      431,
+      256,
+      187
+    ],
+    "offset": [
+      38,
+      41
+    ]
+  },
+  {
+    "frame": 8,
+    "name": "landing",
+    "source_box": [
+      37,
+      636,
+      266,
+      265
+    ],
+    "offset": [
+      21,
+      24
+    ]
+  },
+  {
+    "frame": 9,
+    "name": "sleep",
+    "source_box": [
+      381,
+      665,
+      168,
+      226
+    ],
+    "offset": [
+      39,
+      33
+    ]
+  },
+  {
+    "frame": 10,
+    "name": "eat",
+    "source_box": [
+      701,
+      701,
+      174,
+      190
+    ],
+    "offset": [
+      38,
+      40
+    ]
+  },
+  {
+    "frame": 11,
+    "name": "preen",
+    "source_box": [
+      1002,
+      642,
+      195,
+      249
+    ],
+    "offset": [
+      37,
+      28
+    ]
+  },
+  {
+    "frame": 12,
+    "name": "happy",
+    "source_box": [
+      23,
+      947,
+      315,
+      235
+    ],
+    "offset": [
+      24,
+      31
+    ]
+  },
+  {
+    "frame": 13,
+    "name": "head-tilt",
+    "source_box": [
+      401,
+      930,
+      160,
+      252
+    ],
+    "offset": [
+      39,
+      27
+    ]
+  },
+  {
+    "frame": 14,
+    "name": "fly-rise",
+    "source_box": [
+      652,
+      918,
+      263,
+      248
+    ],
+    "offset": [
+      37,
+      12
+    ]
+  },
+  {
+    "frame": 15,
+    "name": "fly-fall",
+    "source_box": [
+      956,
+      1011,
+      260,
+      185
+    ],
+    "offset": [
+      37,
+      42
+    ]
+  }
+]
